@@ -38,7 +38,9 @@
      width="400" fijo: en escritorio quedan lado a lado y en móvil GitHub las apila (max-width:100%).
      Para forzar que GitHub regenere la imagen de lenguajes, cambia v= -->
 <div align="center">
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=ThiKeiW&layout=compact&langs_count=3&theme=transparent&border_color=2a313c&border_radius=10&custom_title=Lenguajes+m%C3%A1s+usados&card_width=336&v=3" alt="Lenguajes más usados" width="400" align="top" />&nbsp;<img src="https://thikeiw-now-playing.my-prifle.workers.dev/?user=ThiKeiW&width=336" alt="Escuchando ahora (Last.fm)" width="400" align="top" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=ThiKeiW&layout=compact&langs_count=3&theme=transparent&border_color=2a313c&border_radius=10&custom_title=Lenguajes+m%C3%A1s+usados&card_width=336&v=3" alt="Lenguajes más usados" width="400" align="top" />&nbsp;<a href="https://open.spotify.com/user/31ju5dccfmfnvbjimqhdr3f57ii4">
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ju5dccfmfnvbjimqhdr3f57ii4&amp;count=2&amp;width=410&amp;radius=6&amp;explicit=0&amp;album=1&amp;profile=off&amp;username=off&amp;bg_color=0d1117" alt="Spotify recently played" width="410" />
+</a>
 </div>
 
 <br />
